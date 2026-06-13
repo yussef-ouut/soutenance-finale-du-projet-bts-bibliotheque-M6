@@ -1,0 +1,1 @@
+<?php require_once "backend/config/database.php"; $db = Database::getInstance()->getConnection(); $stmt = $db->query("SELECT * FROM utilisateurs WHERE email = "admin@pfehub.com";"); print_r($stmt->fetchAll(PDO::FETCH_ASSOC)); ?>
