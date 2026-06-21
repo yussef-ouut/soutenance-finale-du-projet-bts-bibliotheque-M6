@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Rapport de Projet de Fin d'Études - Bibliothèque BTS</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      line-height: 1.6;
+      color: #333333;
+      margin: 40px;
+    }
+    h1 {
+      color: #1e3a8a;
+      border-bottom: 2px solid #1e3a8a;
+      padding-bottom: 6px;
+      margin-top: 40px;
+      font-size: 22px;
+      text-transform: uppercase;
+    }
+    h2 {
+      color: #0f172a;
+      margin-top: 30px;
+      font-size: 18px;
+      border-left: 4px solid #2563eb;
+      padding-left: 10px;
+    }
+    h3 {
+      color: #334155;
+      margin-top: 20px;
+      font-size: 15px;
+    }
+    p {
+      text-align: justify;
+      margin-bottom: 12px;
+    }
+    ul, ol {
+      margin-left: 20px;
+      margin-bottom: 15px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background-color: #f1f5f9;
+      color: #0f172a;
+      font-weight: bold;
+    }
+    tr:nth-child(even) td {
+      background-color: #f8fafc;
+    }
+    pre {
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 15px;
+      border-radius: 6px;
+      font-family: 'Consolas', 'Courier New', monospace;
+      font-size: 13px;
+      overflow-x: auto;
+      margin: 15px 0;
+    }
+    .cover-page {
+      text-align: center;
+      margin-bottom: 100px;
+      padding: 50px;
+      border: 2px solid #1e3a8a;
+      border-radius: 8px;
+    }
+    .cover-title {
+      font-size: 28px;
+      color: #1e3a8a;
+      margin: 40px 0;
+      font-weight: bold;
+    }
+    .cover-meta {
+      margin-top: 60px;
+      text-align: left;
+      display: table;
+      width: 100%;
+    }
+    .meta-col {
+      display: table-cell;
+      width: 50%;
+      vertical-align: top;
+    }
+    .alert-box {
+      border-left: 4px solid #dc2626;
+      background-color: #fff5f5;
+      padding: 15px;
+      margin: 20px 0;
+      border-radius: 0 6px 6px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= PAGE DE GARDE ================= -->
+  <div class="cover-page">
+    <div style="display: flex; justify-content: space-between; font-weight: bold; font-size: 14px;">
+      <div>
+        Royaume du Maroc<br>
+        Ministère de l'Éducation Nationale
+      </div>
+      <div>
+        Lycée Technique Mohammed VI<br>
+        Brevet de Technicien Supérieur (BTS)
+      </div>
+    </div>
+    
+    <div style="margin-top: 60px; font-size: 16px; font-weight: bold; text-transform: uppercase;">
+      Projet de Fin d'Études présente en vue de l'obtention du diplôme du BTS
+    </div>
+    
+    <div class="cover-title">
+      Plateforme Digitale PFE & Bibliothèque Numérique BTS<br>
+      <span style="font-size: 18px; color: #475569; font-weight: normal;">Système de suivi académique et d'archivage</span>
+    </div>
+    
+    <div style="font-size: 16px; font-weight: bold; color: #2563eb;">
+      Filière : Développement Web et Full Stack (DWFS)
+    </div>
+
+    <div class="cover-meta">
+      <div class="meta-col">
+        <strong>Réalisé par :</strong><br>
+        - AOTARID Youssef<br>
+        - HIDA Yassir
+      </div>
+      <div class="meta-col" style="text-align: right;">
+        <strong>Encadré par :</strong><br>
+        - M. Hicham Alami
+      </div>
+    </div>
+    
+    <div style="margin-top: 80px; font-size: 14px; font-weight: bold;">
+      Année universitaire : 2025-2026
+    </div>
+  </div>
+
+  <!-- ================= SOMMAIRE ================= -->
+  <h1>SOMMAIRE</h1>
+  <ul>
+    <li><strong>Introduction Générale</strong></li>
+    <li><strong>I. Présentation du Contexte et du Cahier des Charges</strong>
+      <ul>
+        <li>1. Problématique et analyse de l'existant</li>
+        <li>2. Solution proposée et Cahier des charges</li>
+      </ul>
+    </li>
+    <li><strong>II. Conception et Modélisation de la Base de Données</strong>
+      <ul>
+        <li>1. Schéma Relationnel et description des tables</li>
+      </ul>
+    </li>
+    <li><strong>III. Réalisation Technique et Code des Idées Créatives</strong>
+      <ul>
+        <li>1. Présentation des pages clés (Captures d'écran et explications)</li>
+        <li>2. Le code des idées créatives (Explications techniques & extraits de code)</li>
+      </ul>
+    </li>
+    <li><strong>Conclusion et Perspectives</strong></li>
+    <li><strong>Bibliographie et Webographie</strong></li>
+  </ul>
+
+  <!-- ================= INTRODUCTION ================= -->
+  <h1>Introduction</h1>
+  <p>
+    Dans le parcours de formation du Brevet de Technicien Supérieur (BTS) – Filière Développement Web et Full Stack (DWFS) au Lycée Technique Mohammed VI de Marrakech, la réalisation d'un Projet de Fin d’Études (PFE) constitue l'étape ultime et la plus significative. Ce travail permet aux futurs techniciens d'appliquer concrètement l'ensemble des connaissances théoriques et pratiques acquises durant leurs deux années d'études (React, TypeScript, PHP, MySQL, GitHub) afin de concevoir une application répondant à un besoin réel.
+  </p>
+  <p>
+    La gestion académique au sein du BTS, notamment le suivi des projets de fin d'études, la déclaration des stages et l'archivage des mémoires étudiants, reposait historiquement sur des méthodes traditionnelles non centralisées (documents imprimés, échanges d'emails, supports physiques). Cette organisation rendait difficile la tâche des enseignants pour suivre la progression de chaque binôme et empêchait les nouvelles promotions de consulter les anciens travaux pour s'en inspirer.
+  </p>
+  <p>
+    Pour résoudre ces problèmes, nous avons développé la plateforme <strong>« Bibliothèque BTS M6 »</strong>. C'est une application web complète qui centralise tout le processus : les étudiants y déclarent leurs projets et stages, mettent à jour leur avancement hebdomadaire et déposent leurs rapports PDF. Les professeurs quant à eux suivent, guident et valident ces travaux. Enfin, une fois validés, les projets et stages basculent automatiquement dans une bibliothèque numérique publique accessible aux visiteurs.
+  </p>
+  <p>
+    Ce rapport présente la démarche suivie, l'analyse des besoins, la conception de la base de données, ainsi que la réalisation technique détaillée de notre application.
+  </p>
+
+  <!-- ================= CHAPITRE I ================= -->
+  <h1>I. Présentation du Contexte et du Cahier des Charges</h1>
+  <p>
+    Le projet s’inscrit dans le cadre de la modernisation et de la numérisation des outils pédagogiques du département BTS du Lycée Technique Mohammed VI de Marrakech.
+  </p>
+
+  <h2>1. Problématique et analyse de l'existant</h2>
+  <p>
+    L'analyse des besoins au sein de l'établissement a mis en évidence plusieurs contraintes majeures :
+  </p>
+  <ul>
+    <li><strong>Absence de traçabilité</strong> : Difficulté pour l'enseignant de visualiser l'historique et la régularité des travaux de chaque binôme d'étudiants de manière centralisée.</li>
+    <li><strong>Perte de documents</strong> : Les rapports de stage et de projet remis sous format papier ou clé USB finissent par être égarés ou détruits avec le temps.</li>
+    <li><strong>Absence d'annuaire des stages</strong> : Les nouveaux étudiants manquent d'informations concrètes sur les entreprises locales (OCP, INWI, Capgemini, etc.) ayant déjà accueilli des stagiaires du BTS.</li>
+  </ul>
+
+  <h2>2. Solution proposée et Cahier des charges</h2>
+  <p>
+    La plateforme se structure autour de quatre espaces d'utilisation définis par le rôle de chaque acteur :
+  </p>
+  
+  <h3>A. Espace Étudiant :</h3>
+  <ul>
+    <li>Création et description du sujet de PFE.</li>
+    <li>Saisie des fiches de suivi périodiques avec le pourcentage d'avancement.</li>
+    <li>Déclaration des informations de stage (entreprise, ville, durée, description).</li>
+    <li>Téléversement du rapport final au format PDF.</li>
+    <li>Messagerie directe avec son enseignant encadrant.</li>
+  </ul>
+
+  <h3>B. Espace Encadrant (Professeur) :</h3>
+  <ul>
+    <li>Consultation de la liste des étudiants encadrés.</li>
+    <li>Lecture et validation des rapports de suivi de progression.</li>
+    <li>Validation des stages déclarés par ses étudiants pour les publier.</li>
+    <li>Validation finale du projet PFE (uniquement si l'avancement est à 100%).</li>
+    <li>Réception d'alertes par notification et chat interne.</li>
+  </ul>
+
+  <h3>C. Espace Administrateur :</h3>
+  <ul>
+    <li>Gestion globale des utilisateurs (création de comptes étudiants/professeurs).</li>
+    <li>Contrôle, modération et suppression de toutes les données.</li>
+    <li>Configuration système (taille limite des PDF, inscriptions publiques, mode maintenance).</li>
+  </ul>
+
+  <h3>D. Espace Visiteur (Bibliothèque Publique) :</h3>
+  <ul>
+    <li>Recherche et consultation des projets validés par filière et technologie.</li>
+    <li>Recherche des entreprises d'accueil des stages par ville et domaine.</li>
+    <li>Téléchargement des rapports de PFE et de stage validés.</li>
+  </ul>
+
+  <!-- ================= CHAPITRE II ================= -->
+  <h1>II. Conception et Modélisation de la Base de Données</h1>
+  <p>
+    Pour garantir la cohérence et l'intégrité de nos données, nous avons modélisé une base de données MySQL structurée avec des contraintes d'intégrité relationnelles strictes.
+  </p>
+
+  <h2>1. Schéma Relationnel et description des tables</h2>
+  <p>
+    La base de données relationnelle est composée de 6 tables principales liées :
+  </p>
+  <ul>
+    <li><strong>utilisateurs</strong> : Contient les comptes (nom, email, mot de passe chiffré par Bcrypt, et rôle : <code>etudiant</code>, <code>encadrant</code>, <code>administrateur</code>).</li>
+    <li><strong>projets</strong> : Stocke les informations du PFE (titre, description, filière, année, état de validation, visibilité publique/privée, ID étudiant et ID encadrant).</li>
+    <li><strong>stages</strong> : Enregistre les fiches de stage déclarées (entreprise, ville, durée, année, état, description).</li>
+    <li><strong>rapports</strong> : Répertorie les fichiers PDF déposés, le type (projet/stage) et le chemin d'accès sécurisé du fichier sur le serveur.</li>
+    <li><strong>suivis</strong> : Table d'association historique enregistrant l'avancement périodique (pourcentage de 0% à 100%, description du travail effectué et commentaires de l'encadrant).</li>
+    <li><strong>notifications</strong> : Contient les messages d'alerte du système.</li>
+  </ul>
+
+  <!-- ================= CHAPITRE III ================= -->
+  <h1>III. Réalisation Technique et Code des Idées Créatives</h1>
+  <p>
+    L'application utilise des technologies modernes pour offrir rapidité et sécurité : un Frontend dynamique sous forme d'une SPA en <strong>React.js / TypeScript</strong>, et un Backend sécurisé programmé en <strong>PHP natif</strong> (architecture MVC) avec authentification <strong>JWT</strong>.
+  </p>
+
+  <h2>1. Présentation des pages clés (Captures d'écran et explications)</h2>
+  
+  <h3>A. La Bibliothèque Numérique (Page Publique)</h3>
+  <p><em>[Insérer ici la capture d'écran de la page Bibliothèque Publique avec ses filtres]</em></p>
+  <p>
+    Cette page permet à n'importe quel visiteur de rechercher des travaux d'anciens étudiants. Les filtres permettent de cibler une technologie spécifique (ex: React, Node.js) ou une filière de BTS.
+  </p>
+
+  <h3>B. Le Tableau de bord Étudiant</h3>
+  <p><em>[Insérer ici la capture d'écran du Dashboard Étudiant (suivis de progression, formulaire de stage)]</em></p>
+  <p>
+    L'étudiant dispose d'un espace pour suivre la progression de son projet. Une barre de progression visuelle indique son taux d'avancement global basé sur sa dernière fiche de suivi. Il peut également téléverser son fichier PDF à partir de cet écran.
+  </p>
+
+  <h3>C. L'Espace de Validation de l'Encadrant</h3>
+  <p><em>[Insérer ici la capture d'écran de l'Espace Validation Professeur]</em></p>
+  <p>
+    Le professeur accède à son tableau de bord affichant la liste des étudiants qu'il supervise. Il peut consulter leurs fiches de suivi, rédiger des commentaires d'évaluation, valider les fiches de stage, et valider définitivement le projet PFE pour publication.
+  </p>
+
+  <h2>2. Le code des idées créatives (Explications techniques & extraits de code)</h2>
+
+  <h3>A. La Règle Métier Critique : Validation bloquée avant 100% de progression</h3>
+  <p>
+    Pour assurer la rigueur académique, le bouton de validation ne s'active pour l'encadrant que si le taux d'avancement de l'étudiant a atteint 100%.
+  </p>
+
+  <h4>Le code Backend PHP (ProjectController.php) :</h4>
+  <pre>
+public function validerProjet($id_projet) {
+    // 1. Récupérer le dernier avancement enregistré pour ce projet
+    $query = "SELECT pourcentage_avancement FROM suivis 
+              WHERE id_projet = :id_projet 
+              ORDER BY date_suivi DESC LIMIT 1";
+    $stmt = $this->db->prepare($query);
+    $stmt->execute([':id_projet' => $id_projet]);
+    $suivi = $stmt->fetch(PDO::FETCH_ASSOC);
+
+    // 2. Vérification de la règle métier
+    if (!$suivi || $suivi['pourcentage_avancement'] &lt; 100) {
+        http_response_code(400);
+        echo json_encode(["message" => "Impossible de valider un projet non terminé."]);
+        return;
+    }
+
+    // 3. Validation et mise en public du projet
+    $updateQuery = "UPDATE projets SET etat = 'valide', visibilite = 'public' WHERE id = :id_projet";
+    $updateStmt = $this->db->prepare($updateQuery);
+    $updateStmt->execute([':id_projet' => $id_projet]);
+
+    echo json_encode(["message" => "Le projet a été validé et publié avec succès !"]);
+}</pre>
+
+  <h4>Le code Frontend React (ValidationButton.tsx) :</h4>
+  <pre>
+import React from 'react';
+
+interface Props {
+  pourcentage: number;
+  onValidate: () => void;
+}
+
+export const ValidationButton: React.FC&lt;Props&gt; = ({ pourcentage, onValidate }) => {
+  const estPret = pourcentage === 100;
+
+  return (
+    &lt;button
+      onClick={onValidate}
+      disabled={!estPret}
+      className={`px-4 py-2 rounded font-bold text-white transition ${
+        estPret 
+          ? 'bg-green-600 hover:bg-green-700 cursor-pointer' 
+          : 'bg-gray-300 cursor-not-allowed opacity-60'
+      }`}
+    &gt;
+      {estPret ? "Valider le Projet" : `En cours (${pourcentage}%)`}
+    &lt;/button&gt;
+  );
+};</pre>
+
+  <h3>B. Liaison Automatique et Intelligente du Stage à l'Encadrant du PFE</h3>
+  <p>
+    Lorsqu'un étudiant crée une déclaration de stage, le système recherche son projet PFE en cours et associe automatiquement le stage au même professeur encadrant pour simplifier la saisie.
+  </p>
+
+  <h4>Le code Backend PHP (StageController.php) :</h4>
+  <pre>
+public function creerStage($data, $id_etudiant) {
+    // 1. Rechercher l'id_encadrant associé au projet de l'étudiant
+    $query = "SELECT id_encadrant FROM projets WHERE id_etudiant = :id_etudiant LIMIT 1";
+    $stmt = $this->db->prepare($query);
+    $stmt->execute([':id_etudiant' => $id_etudiant]);
+    $projet = $stmt->fetch(PDO::FETCH_ASSOC);
+
+    $id_encadrant = $projet ? $projet['id_encadrant'] : null;
+
+    // 2. Insérer le stage en lui attribuant automatiquement le même encadrant
+    $insert = "INSERT INTO stages (entreprise, ville, duree, domaine, description, id_etudiant, id_encadrant) 
+               VALUES (:entreprise, :ville, :duree, :domaine, :description, :id_etudiant, :id_encadrant)";
+    $stmtInsert = $this->db->prepare($insert);
+    $stmtInsert->execute([
+        ':entreprise'  => $data->entreprise,
+        ':ville'       => $data->ville,
+        ':duree'       => $data->duree,
+        ':domaine'     => $data->domaine,
+        ':description' => $data->description,
+        ':id_etudiant' => $id_etudiant,
+        ':id_encadrant' => $id_encadrant
+    ]);
+
+    echo json_encode(["status" => "success", "message" => "Stage déclaré avec liaison automatique."]);
+}</pre>
+
+  <h3>C. Gestion des Fichiers PDF Orphelins (Nettoyage du Serveur)</h3>
+  <p>
+    Ce script de maintenance compare les fichiers physiques du dossier <code>/uploads/reports</code> avec les chemins en base de données et supprime les PDF orphelins pour libérer de l'espace.
+  </p>
+
+  <h4>Le code PHP de Maintenance (MaintenanceService.php) :</h4>
+  <pre>
+public function nettoyerFichiersOrphelins() {
+    $dir = __DIR__ . '/../../uploads/reports/';
+    $fichiersPhysiques = array_diff(scandir($dir), array('.', '..'));
+
+    // 1. Récupérer tous les chemins enregistrés en base de données
+    $query = "SELECT chemin_fichier FROM rapports";
+    $stmt = $this->db->query($query);
+    $cheminsBDD = $stmt->fetchAll(PDO::FETCH_COLUMN);
+
+    $fichiersBDD = array_map(function($chemin) {
+        return basename($chemin);
+    }, $cheminsBDD);
+
+    // 2. Comparer et supprimer les fichiers absents de la BDD
+    $compteur = 0;
+    foreach ($fichiersPhysiques as $fichier) {
+        if (!in_array($fichier, $fichiersBDD)) {
+            unlink($dir . $fichier);
+            $compteur++;
+        }
+    }
+
+    echo json_encode(["message" => "$compteur fichiers orphelins supprimés."]);
+}</pre>
+
+  <!-- ================= CONCLUSION ================= -->
+  <h1>Conclusion et Perspectives</h1>
+  <p>
+    Le développement de la plateforme <strong>« Bibliothèque BTS M6 »</strong> a été pour nous une expérience de synthèse technique extrêmement enrichissante. Elle nous a permis de nous confronter aux réalités du développement d'une application web complète (Full Stack), de la modélisation de la base de données relationnelle à la mise en œuvre de la sécurité d'accès.
+  </p>
+  <p>
+    Grâce à ce projet, le suivi des travaux de BTS au sein du Lycée Technique Mohammed VI dispose maintenant d'un portail moderne, assurant la traçabilité totale et la mise en valeur des productions académiques.
+  </p>
+  
+  <h3>Perspectives d’évolution futures :</h3>
+  <ol>
+    <li><strong>Génération de PV de soutenance</strong> : Permettre au jury d'attribuer une note en ligne et de générer automatiquement la fiche officielle d'évaluation.</li>
+    <li><strong>Statistiques pour l'administration</strong> : Présenter sous forme graphique la répartition des technologies de projets et la localisation des stages.</li>
+    <li><strong>Planification des jurys</strong> : Module de planification pour attribuer les salles et horaires de passage des étudiants en fin d'année.</li>
+  </ol>
+
+  <!-- ================= BIBLIOGRAPHIE ================= -->
+  <h1>Bibliographie et Webographie</h1>
+  <ul>
+    <li><strong>React.js Documentation</strong> : <em>https://react.dev/</em> (Documentation officielle pour les composants React).</li>
+    <li><strong>PHP manual</strong> : <em>https://www.php.net/docs.php</em> (Manuel officiel de PHP et de PDO).</li>
+    <li><strong>MySQL Docs</strong> : <em>https://dev.mysql.com/doc/</em> (Documentation de référence pour SQL).</li>
+    <li><strong>Tailwind CSS Guide</strong> : <em>https://tailwindcss.com/docs</em> (Guide d'intégration des classes CSS).</li>
+  </ul>
+
+</body>
+</html>
